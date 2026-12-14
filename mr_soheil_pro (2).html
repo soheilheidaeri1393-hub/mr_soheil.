@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090d1b">
+  <title>مستر سهیل | طراحی سایت مدرن</title>
+  <meta name="description" content="مستر سهیل؛ طراحی وب‌سایت‌های معرفی، فروشگاهی و شخصی با طراحی مدرن و سازگار با موبایل.">
+  <meta property="og:title" content="مستر سهیل | طراحی سایت مدرن">
+  <meta property="og:description" content="ایده‌ات را به یک حضور حرفه‌ای در وب تبدیل کن.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#080c18;--panel:#111a2d;--panel2:#17233b;--text:#f7f8ff;--muted:#aab5ca;--gold:#e2bd72;--gold2:#ffe6ad;--line:#ffffff17;--green:#20c875;--blue:#8ba8ff}
+    *{box-sizing:border-box;font-family:"Vazirmatn",Tahoma,sans-serif}html{scroll-behavior:smooth;scroll-padding-top:85px}
+    body{margin:0;background:radial-gradient(ellipse at 82% 0%,#485ba52b,transparent 35%),radial-gradient(ellipse at 5% 38%,#d4a34a12,transparent 30%),var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+    a{color:inherit;text-decoration:none}.container{width:min(1140px,92%);margin:auto}
+    .nav{position:sticky;top:0;z-index:20;background:#080c18eF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .navin{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900}.logo{width:43px;height:43px;border-radius:14px;background:linear-gradient(145deg,var(--gold2),#a77b38);display:grid;place-items:center;color:#111827;font-size:21px;box-shadow:0 8px 26px #e2bd7233}
+    .brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px;line-height:1.1}
+    .links{display:flex;gap:22px;color:#c7cede;font-size:12px}.links a:hover{color:var(--gold2)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border-radius:13px;background:linear-gradient(130deg,var(--gold2),var(--gold));color:#171a24;font-weight:900;font-size:13px;border:0;cursor:pointer;transition:.2s;box-shadow:0 10px 28px #e2bd7224}
+    .btn:hover{transform:translateY(-2px);filter:brightness(1.06)}.btn.alt{background:#ffffff0b;border:1px solid var(--line);color:white;box-shadow:none}
+    .hero{padding:82px 0 68px}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:48px}
+    .tag{display:inline-flex;align-items:center;gap:8px;padding:7px 13px;border:1px solid #e2bd7240;background:#e2bd7210;border-radius:50px;color:var(--gold2);font-size:12px;font-weight:800}
+    .spark{width:7px;height:7px;border-radius:50%;background:#66e6a1;box-shadow:0 0 12px #66e6a1}
+    h1{font-size:clamp(39px,6vw,68px);line-height:1.32;letter-spacing:-1.8px;margin:20px 0 13px;font-weight:900}
+    h1 span{background:linear-gradient(100deg,#fff,var(--gold2),#c48c42);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{max-width:590px;color:var(--muted);font-size:15px;line-height:2.2}.actions{display:flex;gap:11px;flex-wrap:wrap;margin-top:25px}
+    .trust{display:flex;gap:18px;flex-wrap:wrap;margin-top:25px;color:#c0cada;font-size:11px}.trust b{color:var(--gold2)}
+    .showcase{position:relative;min-height:390px;display:grid;place-items:center}.glow{position:absolute;width:330px;height:330px;border-radius:50%;background:#d9b36b20;filter:blur(38px)}
+    .window{position:relative;width:min(100%,470px);padding:13px;border:1px solid #ffffff25;border-radius:22px;background:linear-gradient(145deg,#1b2944,#0d1425);box-shadow:0 35px 90px #0009;transform:rotate(-1.5deg)}
+    .dots{display:flex;gap:6px;padding:4px 5px 13px;border-bottom:1px solid var(--line)}.dots i{width:7px;height:7px;border-radius:50%;background:#71809b}
+    .address{margin:0 auto;background:#080e1c;border:1px solid var(--line);border-radius:20px;padding:2px 38px;color:#91a0b9;font-size:9px}
+    .preview{padding:24px 18px 17px}.previewnav{display:flex;justify-content:space-between;color:#e8ebf3;font-size:10px}.previewnav b{color:var(--gold2)}
+    .previewhero{margin:34px 0 24px}.previewhero small{color:var(--gold2);font-size:9px}.previewhero strong{display:block;font-size:25px;line-height:1.5;margin:8px 0}.previewhero p{color:#aab5ca;font-size:9px}
+    .previewbtn{display:inline-block;background:linear-gradient(120deg,var(--gold2),var(--gold));color:#171a24;padding:6px 12px;border-radius:7px;font-size:9px;font-weight:900}
+    .previewcards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.previewcard{border:1px solid var(--line);background:#ffffff08;border-radius:10px;padding:9px}.previewcard b{display:block;color:var(--gold2);font-size:12px}.previewcard span{font-size:8px;color:#aab5ca}
+    .float{position:absolute;background:#111b2e;border:1px solid #ffffff22;border-radius:13px;padding:10px 14px;box-shadow:0 15px 40px #0007;font-size:10px}.float strong{display:block;color:var(--gold2);font-size:14px}.float.one{top:28px;left:-4px}.float.two{bottom:25px;right:-3px}
+    section{padding:70px 0}.head{text-align:center;max-width:680px;margin:0 auto 34px}.kicker{color:var(--gold2);font-size:12px;font-weight:900}.head h2{font-size:clamp(27px,4vw,38px);line-height:1.5;margin:6px 0}.head p{font-size:13px;color:var(--muted);margin:0}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:linear-gradient(145deg,#17233a,#0e1628);border:1px solid var(--line);border-radius:18px;padding:23px;transition:.22s}.card:hover{transform:translateY(-4px);border-color:#e2bd7270}
+    .ico{width:45px;height:45px;border-radius:13px;background:#e2bd7218;color:var(--gold2);display:grid;place-items:center;font-size:21px;margin-bottom:13px}.card h3{font-size:16px;margin:0 0 6px}.card p{font-size:12px;color:var(--muted);margin:0}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}.copy h2{font-size:32px;line-height:1.55;margin:7px 0}.copy p{font-size:13px;color:var(--muted)}
+    .checks{background:linear-gradient(145deg,#192741,#10182a);border:1px solid var(--line);border-radius:20px;padding:25px}.check{display:flex;gap:11px;margin:12px 0;font-size:13px;color:#e0e6f1}.check b{color:var(--gold2)}
+    .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.step{padding:18px;border:1px solid var(--line);border-radius:16px;background:#111a2d}.step em{font-style:normal;color:var(--gold2);font-weight:900;font-size:11px}.step h3{font-size:14px;margin:7px 0 3px}.step p{font-size:11px;color:var(--muted);margin:0}
+    .workcard{overflow:hidden;border:1px solid var(--line);border-radius:17px;background:#111a2d}.art{height:150px;padding:17px;background:radial-gradient(circle at 75% 15%,#d8b46a55,transparent 35%),linear-gradient(135deg,#253653,#0e1424)}.art div{height:100%;border:1px solid #ffffff35;border-radius:9px;background:#0d1424cc;padding:12px}.art b{color:var(--gold2)}.art i{display:block;height:6px;width:65%;background:#ffffff35;border-radius:8px;margin:11px 0}.info{padding:13px}.info b{font-size:13px}.info p{font-size:11px;color:var(--muted);margin:2px 0}
+    .notice{font-size:11px;color:#e8d5a8;background:#e2bd7210;border:1px solid #e2bd7235;padding:11px 14px;border-radius:12px;margin-top:14px}
+    .contact{display:grid;grid-template-columns:.85fr 1.15fr;gap:17px}.panel{background:linear-gradient(145deg,#17233a,#0e1628);border:1px solid var(--line);border-radius:19px;padding:23px}.panel h3{font-size:20px;margin:0 0 7px}.panel p{font-size:12px;color:var(--muted)}
+    .contactrow{display:flex;gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);font-size:12px}.contactrow:last-child{border:0}.contactrow strong{direction:ltr;color:var(--gold2)}
+    .field{margin-bottom:12px}.field label{display:block;font-size:12px;margin-bottom:5px;color:#e0e6f1}.field input,.field textarea,.field select{width:100%;background:#080f1e;color:white;border:1px solid #ffffff22;border-radius:11px;padding:11px 12px;font:inherit;font-size:12px;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}.field textarea{min-height:90px;resize:vertical}.formbuttons{display:flex;gap:9px;flex-wrap:wrap}.formbuttons .btn{flex:1}
+    .fine{font-size:10px!important;color:#93a0b7!important}.footer{border-top:1px solid var(--line);padding:22px 0;color:#9da8bb;font-size:11px}.footerin{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+    .promo{padding:24px 0 12px}
+    .promo-inner{display:flex;align-items:center;justify-content:space-between;gap:22px;padding:25px 28px;border:1px solid #e2bd7255;border-radius:20px;background:radial-gradient(ellipse at 10% 50%,#e2bd7220,transparent 45%),linear-gradient(115deg,#182642,#10182a);box-shadow:0 18px 48px #0005}
+    .promo-label{display:inline-block;color:var(--gold2);font-size:10px;font-weight:900;letter-spacing:1px}
+    .promo h2{font-size:clamp(18px,3vw,25px);line-height:1.6;margin:5px 0}
+    .promo p{font-size:12px;color:var(--muted);margin:0;max-width:680px}
+    @media(max-width:650px){.promo-inner{align-items:flex-start;flex-direction:column;padding:21px}.promo-inner .btn{width:100%}}
+    .floatwa{position:fixed;left:18px;bottom:18px;z-index:25;width:53px;height:53px;border-radius:50%;display:grid;place-items:center;background:var(--green);color:white;font-size:23px;box-shadow:0 10px 28px #20c87555}
+    @media(max-width:850px){.hero-grid,.split,.contact{grid-template-columns:1fr}.grid3{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.links{display:none}.showcase{min-height:350px}}
+    @media(max-width:560px){.navin{height:65px}.nav .btn{padding:9px 12px;font-size:11px}.hero{padding:48px 0}.hero-grid{gap:15px}h1{font-size:42px}.showcase{min-height:300px}.window{width:96%}.float.one{top:4px;left:0}.float.two{bottom:5px;right:0}.grid3{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}section{padding:53px 0}.copy h2{font-size:27px}.formbuttons .btn{flex-basis:100%}}
+  </style>
+</head>
+<body>
+<header class="nav"><div class="container navin">
+  <a class="brand" href="#home"><span class="logo">S</span><span>مستر سهیل<small>MR SOHEIL</small></span></a>
+  <nav class="links"><a href="#services">خدمات</a><a href="#why">مزیت‌ها</a><a href="#work">نمونه‌کارها</a><a href="#contact">ثبت سفارش</a></nav>
+  <a class="btn" href="#contact">شروع همکاری ↗</a>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="container hero-grid">
+  <div>
+    <div class="tag"><span class="spark"></span> استودیو طراحی وب مستر سهیل</div>
+    <h1>ایده‌ات را به یک<br><span>سایت حرفه‌ای</span> تبدیل کن.</h1>
+    <p class="lead">برای معرفی کسب‌وکار، نمایش خدمات یا ارائه محصولاتت یک وب‌سایت شیک، سریع و سازگار با موبایل داشته باش. از طراحی اولیه تا آماده‌سازی برای انتشار، قدم‌به‌قدم همراه پروژه‌ات هستیم.</p>
+    <div class="actions"><a class="btn" href="#contact">درخواست مشاوره رایگان ←</a><a class="btn alt" href="#work">دیدن طرح‌ها</a></div>
+    <div class="trust"><span>✦ <b>طراحی واکنش‌گرا</b></span><span>✦ ساختار مرتب</span><span>✦ ارتباط مستقیم</span></div>
+  </div>
+  <div class="showcase"><div class="glow"></div><div class="window"><div class="dots"><i></i><i></i><i></i><div class="address">your-brand.ir</div></div><div class="preview">
+    <div class="previewnav"><b>YOUR BRAND</b><span>خانه　 خدمات　 تماس</span></div>
+    <div class="previewhero"><small>به دنیای آنلاین خوش آمدید</small><strong>کسب‌وکار شما،<br>یک قدم جلوتر</strong><p>یک تجربه دیجیتال متفاوت برای مشتریان شما.</p><span class="previewbtn">مشاهده خدمات ←</span></div>
+    <div class="previewcards"><div class="previewcard"><b>01</b><span>طراحی اختصاصی</span></div><div class="previewcard"><b>02</b><span>نمایش موبایل</span></div><div class="previewcard"><b>03</b><span>سرعت مناسب</span></div></div>
+  </div></div><div class="float one"><strong>MODERN WEB</strong> ظاهر حرفه‌ای و امروزی</div><div class="float two"><strong>موبایل + کامپیوتر</strong> نمایش واکنش‌گرا</div></div>
+</div></section>
+
+
+<section class="promo" aria-label="تبلیغ مستر سهیل">
+  <div class="container promo-inner">
+    <div>
+      <span class="promo-label">MR SOHEIL • طراحی وب</span>
+      <h2>مستر سهیل؛ شروع حرفه‌ای کسب‌وکار شما در دنیای آنلاین</h2>
+      <p>برای معرفی کسب‌وکارت، جذب مشتری و ساختن یک حضور ماندگار در اینترنت، همین امروز درخواستت را ثبت کن.</p>
+    </div>
+    <a class="btn" href="#contact">ثبت سفارش و مشاوره رایگان ←</a>
+  </div>
+</section>
+
+<section id="services"><div class="container"><div class="head"><span class="kicker">خدمات مستر سهیل</span><h2>برای حضور آنلاین، از اینجا شروع کن</h2><p>نوع سایت بر اساس هدف و امکانات موردنیاز پروژه مشخص می‌شود.</p></div>
+  <div class="grid3">
+    <article class="card"><div class="ico">▦</div><h3>سایت معرفی کسب‌وکار</h3><p>معرفی مجموعه، خدمات، اطلاعات تماس و راه‌های ارتباط با مشتری.</p></article>
+    <article class="card"><div class="ico">◇</div><h3>سایت فروشگاهی</h3><p>نمایش محصولات و دسته‌بندی‌ها؛ امکانات سفارش و پرداخت پس از بررسی نیازها.</p></article>
+    <article class="card"><div class="ico">✧</div><h3>سایت شخصی و رزومه</h3><p>معرفی مهارت‌ها، نمونه‌کارها، سوابق و راه‌های ارتباطی.</p></article>
+    <article class="card"><div class="ico">▤</div><h3>سایت آموزشی</h3><p>معرفی دوره‌ها، مدرس‌ها و محتوای آموزشی.</p></article>
+    <article class="card"><div class="ico">⌘</div><h3>صفحه فرود تبلیغاتی</h3><p>یک صفحه متمرکز برای معرفی پیشنهاد یا دریافت درخواست مشتری.</p></article>
+    <article class="card"><div class="ico">⚙</div><h3>به‌روزرسانی سایت</h3><p>بهبود ظاهر، اصلاح بخش‌ها و افزودن امکانات به سایت موجود.</p></article>
+  </div>
+</div></section>
+
+<section id="why"><div class="container split">
+  <div class="copy"><span class="kicker">چرا مستر سهیل؟</span><h2>زیبایی مهم است؛<br>کاربردی بودن مهم‌تر.</h2><p>یک سایت خوب باید در نگاه اول اعتماد ایجاد کند، اطلاعات را واضح نشان دهد و مسیر تماس یا سفارش را ساده کند. قبل از شروع، نیازهای پروژه بررسی می‌شوند تا امکانات اضافه و هزینه‌های بی‌دلیل ایجاد نشود.</p><a class="btn" href="#contact">مشاوره درباره پروژه</a></div>
+  <div class="checks"><div class="check">✓ <div><b>طراحی متناسب با موضوع</b><br><span class="fine">رنگ و چیدمان هماهنگ با هویت کسب‌وکار</span></div></div><div class="check">✓ <div><b>سازگار با موبایل و کامپیوتر</b><br><span class="fine">چیدمان مناسب صفحه‌های مختلف</span></div></div><div class="check">✓ <div><b>آماده‌سازی پایه برای گوگل</b><br><span class="fine">عنوان و توضیحات مناسب؛ بدون تضمین رتبه</span></div></div><div class="check">✓ <div><b>روند شفاف همکاری</b><br><span class="fine">شرح امکانات، زمان و هزینه پیش از توافق</span></div></div></div>
+</div></section>
+
+<section><div class="container"><div class="head"><span class="kicker">مراحل انجام پروژه</span><h2>از درخواست تا تحویل سایت</h2><p>مراحل روشن و قابل پیگیری برای شروع یک همکاری منظم.</p></div><div class="steps">
+  <div class="step"><em>۰۱ / شناخت</em><h3>بررسی نیازها</h3><p>هدف سایت و امکانات موردنیاز مشخص می‌شود.</p></div>
+  <div class="step"><em>۰۲ / طراحی</em><h3>ساخت طرح اولیه</h3><p>ظاهر و چیدمان پیشنهادی آماده می‌شود.</p></div>
+  <div class="step"><em>۰۳ / اجرا</em><h3>ساخت و آزمایش</h3><p>صفحات ساخته و روی موبایل و کامپیوتر بررسی می‌شوند.</p></div>
+  <div class="step"><em>۰۴ / انتشار</em><h3>تحویل پروژه</h3><p>پس از تأیید و توافق، سایت منتشر می‌شود.</p></div>
+</div></div></section>
+
+<section id="work"><div class="container"><div class="head"><span class="kicker">گالری طراحی</span><h2>چند سبک پیشنهادی</h2><p>این موارد طرح‌های نمایشی هستند و نمونه‌کار واقعی مشتری محسوب نمی‌شوند.</p></div>
+  <div class="grid3">
+    <article class="workcard"><div class="art"><div><b>رستوران شما</b><i></i><i></i><i></i></div></div><div class="info"><b>وب‌سایت رستوران</b><p>منو، معرفی و راه‌های سفارش</p></div></article>
+    <article class="workcard"><div class="art" style="background:linear-gradient(135deg,#244957,#101626)"><div><b>فروشگاه آنلاین</b><i></i><i></i><i></i></div></div><div class="info"><b>وب‌سایت فروشگاهی</b><p>محصولات و دسته‌بندی‌ها</p></div></article>
+    <article class="workcard"><div class="art" style="background:linear-gradient(135deg,#47315e,#101626)"><div><b>آکادمی شما</b><i></i><i></i><i></i></div></div><div class="info"><b>وب‌سایت آموزشی</b><p>دوره‌ها و معرفی مدرس‌ها</p></div></article>
+  </div><div class="notice">برای اعتمادسازی، فقط پروژه‌های واقعی و تأییدشده را به‌عنوان نمونه‌کار منتشر کن.</div>
+</div></section>
+
+<section id="contact"><div class="container"><div class="head"><span class="kicker">شروع یک پروژه تازه</span><h2>درخواستت را برای مستر سهیل بفرست</h2><p>فرم را پر کن و روش ارتباط را انتخاب کن؛ متن پیام برایت آماده می‌شود.</p></div>
+  <div class="contact">
+    <div class="panel"><h3>راه‌های ارتباطی</h3><p>برای مشاوره اولیه و بررسی جزئیات پروژه از راه‌های زیر استفاده کن.</p>
+      <a class="contactrow" href="tel:+989965072044">☎ <span>تماس تلفنی<br><strong>۰۹۹۶۵۰۷۲۰۴۴</strong></span></a>
+      <a class="contactrow" href="https://wa.me/989965072044" target="_blank" rel="noopener">✉ <span>واتساپ<br><strong>ارسال پیام</strong></span></a>
+      <a class="contactrow" href="sms:+989965072044">▣ <span>پیامک<br><strong>باز کردن برنامه پیامک</strong></span></a>
+      <p class="fine">شماره تماس فعلی همان شماره‌ای است که در نسخه قبلی سایت ثبت شده بود. پیش از انتشار عمومی، مطمئن شو مالک شماره با نمایش آن موافق است.</p>
+    </div>
+    <form class="panel" id="messageForm">
+      <div class="field"><label for="name">نام شما</label><input id="name" name="name" placeholder="نام و نام خانوادگی" required maxlength="60"></div>
+      <div class="field"><label for="type">نوع سایت</label><select id="type" name="type"><option>سایت معرفی کسب‌وکار</option><option>سایت فروشگاهی</option><option>سایت شخصی و رزومه</option><option>سایت آموزشی</option><option>صفحه فرود تبلیغاتی</option><option>به‌روزرسانی سایت</option><option>هنوز مطمئن نیستم</option></select></div>
+      <div class="field"><label for="details">توضیحات پروژه</label><textarea id="details" name="details" placeholder="چه امکاناتی لازم داری؟"></textarea></div>
+      <div class="formbuttons"><button class="btn" type="button" id="sendWhatsApp">ارسال با واتساپ ↗</button><button class="btn alt" type="button" id="sendSMS">ارسال با پیامک ▣</button></div>
+      <p class="fine">با انتخاب پیامک، برنامه پیامک گوشی با متن آماده باز می‌شود؛ ارسال نهایی را خودت انجام می‌دهی. این فرم اطلاعات را در سرور ذخیره نمی‌کند.</p>
+    </form>
+  </div>
+</div></section>
+</main>
+<footer class="footer"><div class="container footerin"><span>© مستر سهیل — تمامی حقوق محفوظ است.</span><span>طراحی وب با تمرکز بر تجربه کاربری</span></div></footer>
+<a class="floatwa" href="https://wa.me/989965072044" target="_blank" rel="noopener" aria-label="واتساپ">✉</a>
+<script>
+  const phone = "989965072044";
+  function buildMessage(){
+    const name = document.getElementById("name").value.trim();
+    const type = document.getElementById("type").value;
+    const details = document.getElementById("details").value.trim();
+    if(!name){document.getElementById("name").focus();alert("لطفاً نام خود را وارد کن.");return null;}
+    return `سلام، من ${name} هستم. برای ${type} درخواست مشاوره دارم.\nتوضیحات: ${details || "لطفاً برای راهنمایی با من تماس بگیرید."}`;
+  }
+  document.getElementById("sendWhatsApp").addEventListener("click",()=>{
+    const msg=buildMessage();if(msg)window.open(`https://wa.me/${phone}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+  });
+  document.getElementById("sendSMS").addEventListener("click",()=>{
+    const msg=buildMessage();if(msg)window.location.href=`sms:+${phone}?body=${encodeURIComponent(msg)}`;
+  });
+</script>
+</body>
+</html>
